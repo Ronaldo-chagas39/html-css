@@ -1,0 +1,37 @@
+@charset "UTF-8";
+
+/*
+    em HTML é id = em CSS é # (só pode um elemento)
+    em HTML é class = em css é . (pode varios elementos)
+*/
+
+body{
+    background-color: #D3CCFF;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    color: #100A33;
+}
+
+h1#principal{
+    text-align: center;
+    background-color: #6252CC;
+    color: white;
+}
+
+h2{
+    color: #0D0066;
+}
+
+.basico{
+color: #0D0066;
+}
+
+.intermediario{
+color: #661400;
+}
+
+.avancado{
+color: #666400;
+}
